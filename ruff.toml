@@ -1,0 +1,11 @@
+# Minimal lint config: real errors only (syntax, undefined names, unused imports/variables).
+target-version = "py311"
+extend-exclude = [".venv", "**/.venv", "node_modules"]
+
+[lint]
+select = ["E4", "E7", "E9", "F"]
+# O, D, I follow the storage formula in contracts/CONTRACTS.md.
+ignore = ["E741"]
+
+[lint.per-file-ignores]
+"**/__init__.py" = ["F401"]
