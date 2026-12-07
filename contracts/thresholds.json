@@ -1,0 +1,39 @@
+{
+  "_comment": "Tunable thresholds shared by the offline pipeline and backend duplicate engine.",
+  "phash": {
+    "algorithm": "imagehash.phash",
+    "hash_size": 8,
+    "hex_length": 16
+  },
+  "video": {
+    "sample_fps": 1,
+    "frame_change_min_phash_distance": 12,
+    "frame_change_min_pixel_fraction": 0.01,
+    "frame_change_pixel_level": 24,
+    "frame_max_width_px": 1280,
+    "frame_format": "webp",
+    "whisper_model": "small",
+    "whisper_compute_type": "int8",
+    "whisper_device": "cpu",
+    "whisper_compute_type_cuda": "int8_float16"
+  },
+  "document": {
+    "page_image_format": "webp",
+    "page_image_max_width_px": 1280
+  },
+  "duplicates": {
+    "shared_slide_max_phash_distance": 4,
+    "similar_slide_max_phash_distance": 12,
+    "similar_slide_min_text_ratio": 0.85,
+    "min_normalised_text_chars_for_text_match": 20
+  },
+  "unique_slides": {
+    "enabled": true,
+    "thumb_width": 320,
+    "thumb_height": 180,
+    "block_px": 20,
+    "pixel_level": 24,
+    "max_block_change_fraction": 0.05,
+    "max_phash_distance": 6
+  }
+}
